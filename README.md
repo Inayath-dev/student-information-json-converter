@@ -44,7 +44,7 @@ Structured-output-project/
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/Inayath-dev/student-information-json-converter.git
    cd Structured-output-project
    ```
 
