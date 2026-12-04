@@ -26,7 +26,7 @@ The project uses Pydantic to validate generated data and a custom consistency ch
 ## Project Structure
 
 ```text
-Structured-output-project/
+student-information-json-converter/
 ├── main.py
 ├── schema.py
 ├── validator.py
@@ -45,7 +45,7 @@ Structured-output-project/
 
    ```bash
    git clone https://github.com/Inayath-dev/student-information-json-converter.git
-   cd Structured-output-project
+   cd student-information-json-converter
    ```
 
 2. Create a virtual environment:
